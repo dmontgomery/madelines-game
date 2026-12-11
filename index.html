@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="John the Beachcomber, a text adventure by Madeline Montgomery." />
+    <title>John the Beachcomber</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐚</text></svg>" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div class="crt">
+      <main id="screen" aria-live="polite">
+        <div id="output"></div>
+        <form id="prompt" autocomplete="off">
+          <label for="cmd">Enter your move:</label>
+          <input id="cmd" name="cmd" type="text" spellcheck="false" autocapitalize="off" autofocus />
+        </form>
+      </main>
+      <nav id="pad" aria-label="Quick commands">
+        <button data-cmd="north">N</button>
+        <button data-cmd="west">W</button>
+        <button data-cmd="get" class="get">GET</button>
+        <button data-cmd="east">E</button>
+        <button data-cmd="south">S</button>
+      </nav>
+      <footer>A game by Madeline Montgomery · type <b>help</b> for commands</footer>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
